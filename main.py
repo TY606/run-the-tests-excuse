@@ -1,7 +1,10 @@
-"""Print the one-line entry, then save it to /output."""
+"""Did you run the tests? Print the excuse, then save it."""
 import os
 
-ENTRY = 'I ran the tests in my head, and in that environment, with no users, no data and no Friday deploy, they passed beautifully.'
+ENTRY = (
+    "I ran the tests in my head, and in that environment, with no "
+    "users, no data and no Friday deploy, they passed beautifully."
+)
 
 
 def main():
